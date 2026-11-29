@@ -1,0 +1,25 @@
+{
+  "en": "True growth doesn't happen when you know all the answers; it begins the moment you become comfortable with making mistakes. Every small stumble teaches you something that success never could.",
+  "ko": "진정한 성장은 모든 정답을 알고 있을 때 일어나는 것이 아니라, 실수를 편안하게 받아들이기 시작하는 순간 찾아옵니다. 작은 걸림돌 하나하나가 성공만으로는 결코 배울 수 없는 것들을 가르쳐 줍니다.",
+  "subject": "quote",
+  "expressions": [
+    {
+      "en": "become comfortable with",
+      "ko": "~에 익숙해지다, 편안해지다",
+      "example": "It took me several weeks to become comfortable with speaking up in team meetings.",
+      "exampleKo": "팀 회의에서 의견을 내는 것에 익숙해지기까지 몇 주가 걸렸습니다."
+    },
+    {
+      "en": "the moment",
+      "ko": "~하는 순간",
+      "example": "The moment I shifted my mindset, everything became much easier to handle.",
+      "exampleKo": "마음가짐을 바꾸는 순간, 모든 것을 다루기가 훨씬 쉬워졌습니다."
+    },
+    {
+      "en": "make mistakes",
+      "ko": "실수를 하다",
+      "example": "Don't be afraid of making mistakes when you are learning a new language.",
+      "exampleKo": "새로운 언어를 배울 때는 실수하는 것을 두려워하지 마세요."
+    }
+  ]
+}
