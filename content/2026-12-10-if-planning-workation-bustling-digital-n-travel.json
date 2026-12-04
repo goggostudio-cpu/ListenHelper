@@ -1,0 +1,31 @@
+{
+  "en": "If you are planning a workation in a bustling digital nomad hub like Lisbon, clear communication with your team is essential. Before you depart, establish set working hours so your colleagues know exactly when you are reachable across different time zones. Always double-check your accommodation's Wi-Fi speed in advance to avoid unexpected technical glitches during important meetings. Finding a reliable local coworking space can also help you stay productive while connecting with fellow travelers. Balancing work and travel takes conscious effort, but clear boundaries allow you to meet deadlines smoothly and explore the city guilt-free.",
+  "ko": "리스본처럼 디지털 노마드가 많이 모이는 도시에서 워케이션을 계획 중이라면 팀과의 명확한 소통이 필수적입니다. 출발하기 전에 정해진 근무 시간을 설정해 두어야 동료들이 서로 다른 시차 속에서도 언제 연락이 가능한지 명확히 알 수 있습니다. 중요한 회의 중 예상치 못한 기술적 문제를 방지하려면 숙소의 와이파이 속도를 사전에 꼭 다시 확인하세요. 믿을 만한 현지 공유 오피스를 찾는 것도 동료 여행자들과 교류하면서 생산성을 유지하는 데 도움이 됩니다. 일과 여행의 균형을 맞추는 것은 의식적인 노력이 필요하지만, 확실한 경계를 세워두면 마감일을 무난히 지키면서도 죄책감 없이 도시를 둘러볼 수 있습니다.",
+  "subject": "travel",
+  "expressions": [
+    {
+      "en": "across different time zones",
+      "ko": "서로 다른 시차 속에서",
+      "example": "Managing a global remote team means scheduling check-ins across different time zones.",
+      "exampleKo": "글로벌 원격 팀을 관리한다는 것은 서로 다른 시차를 고려해 회의 일정을 조율해야 함을 의미합니다."
+    },
+    {
+      "en": "in advance",
+      "ko": "미리, 사전에",
+      "example": "You should book your train tickets in advance to secure the best seats.",
+      "exampleKo": "좋은 좌석을 확보하려면 기차표를 미리 예매하는 것이 좋습니다."
+    },
+    {
+      "en": "stay productive",
+      "ko": "생산성을 유지하다",
+      "example": "Taking short walks during the afternoon helps me stay productive all day.",
+      "exampleKo": "오후에 잠깐 산책을 하면 온종일 생산성을 유지하는 데 도움이 됩니다."
+    },
+    {
+      "en": "meet deadlines",
+      "ko": "마감일을 지키다",
+      "example": "Even while traveling overseas, she never fails to meet client deadlines.",
+      "exampleKo": "그녀는 해외를 여행하는 동안에도 고객과의 마감일을 어기지 않습니다."
+    }
+  ]
+}

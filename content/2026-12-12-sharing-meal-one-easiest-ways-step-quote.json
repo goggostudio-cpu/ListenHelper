@@ -1,0 +1,31 @@
+{
+  "en": "Sharing a meal is one of the easiest ways to step into someone else's world. Every traditional dish carries centuries of history, turning a simple dinner into a conversation that goes far beyond language.",
+  "ko": "함께 식사를 하는 것은 다른 사람의 세계로 발을 들이는 가장 쉬운 방법 중 하나입니다. 모든 전통 음식에는 수 세기의 역사가 담겨 있어, 소박한 저녁 식사도 언어를 뛰어넘는 대화로 만들어 줍니다.",
+  "subject": "quote",
+  "expressions": [
+    {
+      "en": "step into someone's world",
+      "ko": "누군가의 세계로 들어가다, 타인의 삶을 경험하다",
+      "example": "Traveling alone allows you to step into someone else's world without any distractions.",
+      "exampleKo": "혼자 여행을 하면 어떤 방해도 받지 않고 다른 이의 삶을 온전히 경험해 볼 수 있다."
+    },
+    {
+      "en": "carry history",
+      "ko": "역사를 간직하다, 역사를 담고 있다",
+      "example": "These old stone alleys carry history in every corner.",
+      "exampleKo": "이 오래된 돌골목들은 구석구석 역사를 간직하고 있다."
+    },
+    {
+      "en": "turn A into B",
+      "ko": "A를 B로 바꾸다",
+      "example": "A warm cup of tea can turn a stressful afternoon into a relaxing break.",
+      "exampleKo": "따뜻한 차 한 잔은 스트레스 가득한 오후를 편안한 휴식으로 바꿔 줄 수 있다."
+    },
+    {
+      "en": "go far beyond",
+      "ko": "~을 훨씬 넘어서다",
+      "example": "Her impact on the community goes far beyond her role as a teacher.",
+      "exampleKo": "지역 사회에 미친 그녀의 영향력은 교사로서의 역할을 훨씬 뛰어넘는다."
+    }
+  ]
+}
