@@ -1,0 +1,31 @@
+{
+  "en": "True progress rarely feels like a sudden breakthrough. Instead, it comes from showing up every day, embracing awkward mistakes, and giving yourself permission to be a beginner.",
+  "ko": "진정한 성장은 갑작스러운 도약처럼 느껴지는 경우가 드뭅니다. 오히려 매일 꾸준히 임하고, 어색한 실수를 담담히 받아들이며, 스스로에게 초보자가 될 기회를 주는 데서 비롯됩니다.",
+  "subject": "quote",
+  "expressions": [
+    {
+      "en": "sudden breakthrough",
+      "ko": "갑작스러운 돌파구, 획기적인 발전",
+      "example": "The scientists worked quietly for months before achieving a sudden breakthrough.",
+      "exampleKo": "과학자들은 획기적인 발전을 이루기 전까지 수개월 동안 묵묵히 일했습니다."
+    },
+    {
+      "en": "show up",
+      "ko": "꾸준히 임하다, 출석하다",
+      "example": "Improving your English is largely about showing up, even on days when you feel tired.",
+      "exampleKo": "영어 실력을 향상하는 것은 피곤한 날에도 꾸준히 해나가는 데 크게 좌우됩니다."
+    },
+    {
+      "en": "embrace mistakes",
+      "ko": "실수를 긍정적으로 받아들이다",
+      "example": "If you want to build real confidence, you need to learn to embrace mistakes.",
+      "exampleKo": "진정한 자신감을 기르고 싶다면 실수를 자연스럽게 받아들이는 법을 배워야 합니다."
+    },
+    {
+      "en": "give yourself permission",
+      "ko": "스스로에게 허락하다, 여유를 주다",
+      "example": "Give yourself permission to take a break when you start feeling overwhelmed.",
+      "exampleKo": "압도당하는 기분이 들기 시작할 때는 스스로에게 잠시 쉴 여유를 허락하세요."
+    }
+  ]
+}
