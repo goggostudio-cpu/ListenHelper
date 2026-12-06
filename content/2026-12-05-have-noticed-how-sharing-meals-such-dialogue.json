@@ -1,0 +1,61 @@
+{
+  "subject": "dialogue",
+  "lines": [
+    {
+      "speaker": "A",
+      "en": "Have you noticed how sharing meals is such a big deal in Korea?",
+      "ko": "한국에서는 같이 밥 먹는 걸 정말 중요하게 여긴다는 거 느껴본 적 있어?"
+    },
+    {
+      "speaker": "B",
+      "en": "Totally. Back home, people usually grab something quick on their own, so it was a culture shock at first.",
+      "ko": "완전 공감해. 우리 동네에서는 보통 혼자서 대충 때우곤 해서, 처음엔 일종의 문화 충격이었어."
+    },
+    {
+      "speaker": "A",
+      "en": "I get that. For us, sitting around the table is all about building connections.",
+      "ko": "이해해. 우리한테는 식탁에 둘러앉는 게 서로 정을 나누고 유대감을 쌓는 핵심이거든."
+    },
+    {
+      "speaker": "B",
+      "en": "Sharing side dishes felt awkward initially, but now it feels super warm and cozy.",
+      "ko": "처음엔 반찬을 나눠 먹는 게 낯설었는데, 지금은 정말 정겹고 따뜻하게 느껴져."
+    },
+    {
+      "speaker": "A",
+      "en": "Food really is the best way to get a taste of another culture, isn't it?",
+      "ko": "음식이란 게 다른 문화를 깊이 이해하는 가장 좋은 방법인 것 같아, 그렇지?"
+    },
+    {
+      "speaker": "B",
+      "en": "Definitely. I feel like I understand this country so much better through its cuisine.",
+      "ko": "맞아. 음식을 통해서 이 나라를 훨씬 더 깊이 이해하게 된 느낌이야."
+    }
+  ],
+  "expressions": [
+    {
+      "en": "a big deal",
+      "ko": "대단한 일, 중요한 것",
+      "example": "Don't stress too much about the presentation; it's really not a big deal.",
+      "exampleKo": "발표 때문에 너무 스트레스받지 마, 사실 그렇게 대단한 일도 아니야."
+    },
+    {
+      "en": "grab something quick",
+      "ko": "간단하게 끼니를 때우다",
+      "example": "We have twenty minutes before the movie starts, so let's grab something quick.",
+      "exampleKo": "영화 시작까지 20분 남았으니까 간단하게 뭐 좀 사 먹자."
+    },
+    {
+      "en": "get a taste of",
+      "ko": "~을 맛보다, 미리 경험해 보다",
+      "example": "Volunteering abroad allowed me to get a taste of local traditions.",
+      "exampleKo": "해외 봉사활동을 하면서 현지 전통을 직접 경험해 볼 수 있었어."
+    },
+    {
+      "en": "feel awkward",
+      "ko": "어색하게 느끼다, 낯설다",
+      "example": "It's totally normal to feel awkward on your first day at a new job.",
+      "exampleKo": "새 직장에서의 첫날에 어색함을 느끼는 건 아주 자연스러운 일이야."
+    }
+  ]
+}

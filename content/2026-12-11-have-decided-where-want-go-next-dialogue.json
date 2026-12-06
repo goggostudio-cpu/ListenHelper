@@ -1,0 +1,71 @@
+{
+  "subject": "dialogue",
+  "lines": [
+    {
+      "speaker": "A",
+      "en": "Have you decided where you want to go for your next vacation?",
+      "ko": "다음 휴가 때 어디 갈지 정했어?"
+    },
+    {
+      "speaker": "B",
+      "en": "Actually, I'm thinking about going somewhere off the beaten path this time.",
+      "ko": "사실 이번에는 남들이 잘 안 가는 색다른 곳으로 가볼까 해."
+    },
+    {
+      "speaker": "A",
+      "en": "Really? You usually stick to popular resort towns.",
+      "ko": "정말? 너 원래 유명한 휴양지만 주로 가잖아."
+    },
+    {
+      "speaker": "B",
+      "en": "I know, but I want to step out of my comfort zone and try local homestays.",
+      "ko": "맞아, 근데 이번엔 익숙한 틀에서 벗어나서 현지 민박을 한번 경험해 보고 싶더라고."
+    },
+    {
+      "speaker": "A",
+      "en": "That sounds exciting! Immersing yourself in daily local life can be truly eye-opening.",
+      "ko": "재미있겠다! 현지인들의 일상에 직접 녹아드는 건 정말 시야를 넓혀주는 경험이지."
+    },
+    {
+      "speaker": "B",
+      "en": "Exactly. I feel like those unpredictable moments make the best travel stories.",
+      "ko": "내 말이. 그런 예측할 수 없는 순간들이 최고의 여행 이야기를 만들어 주잖아."
+    },
+    {
+      "speaker": "A",
+      "en": "Count me in if you want a travel buddy; I'm ready for something new, too.",
+      "ko": "동행 필요하면 나도 끼워줘. 나도 색다른 경험을 해볼 준비가 됐거든."
+    },
+    {
+      "speaker": "B",
+      "en": "Deal! Let's start looking into some hidden gems this weekend.",
+      "ko": "좋아! 이번 주말에 숨은 명소들부터 같이 찾아보자."
+    }
+  ],
+  "expressions": [
+    {
+      "en": "off the beaten path",
+      "ko": "남들이 잘 안 가는, 색다른 곳에 위치한",
+      "example": "We found a charming little bakery tucked away off the beaten path.",
+      "exampleKo": "우리는 인적이 드문 한적한 골목에서 작고 매력적인 빵집을 발견했다."
+    },
+    {
+      "en": "step out of one's comfort zone",
+      "ko": "익숙한 틀(안주하던 영역)에서 벗어나다",
+      "example": "Studying abroad forced her to step out of her comfort zone.",
+      "exampleKo": "외국 유학은 그녀가 익숙한 환경에서 벗어나 새로운 도전을 하도록 이끌었다."
+    },
+    {
+      "en": "eye-opening",
+      "ko": "새로운 깨달음을 주는, 시야를 넓혀주는",
+      "example": "Visiting the historical ruins was an eye-opening experience for the students.",
+      "exampleKo": "그 역사적 유적지를 방문한 것은 학생들에게 시야를 크게 넓혀주는 경험이었다."
+    },
+    {
+      "en": "count someone in",
+      "ko": "~를 포함시키다, 끼워주다",
+      "example": "If you're going for dinner after work, definitely count me in.",
+      "exampleKo": "퇴근하고 저녁 먹으러 갈 거면 나도 꼭 끼워줘."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "en": "Slowing down isn't a sign of weakness; it's a chance to listen to yourself. When you pause to reflect, you give your mind the space it needs to heal, recharge, and find the right direction again.",
+  "ko": "속도를 늦추는 것은 나약함의 표시가 아니라, 내면의 소리에 귀 기울일 기회입니다. 잠시 멈추어 스스로를 돌아볼 때, 마음은 치유되고 재충전되어 다시 올바른 방향을 찾을 여유를 얻습니다.",
+  "subject": "quote",
+  "expressions": [
+    {
+      "en": "slow down",
+      "ko": "속도를 늦추다, 여유를 갖다",
+      "example": "You have been working non-stop all week, so try to slow down this weekend.",
+      "exampleKo": "한 주 내내 쉬지 않고 일했으니 이번 주말에는 여유를 좀 가져 보세요."
+    },
+    {
+      "en": "a sign of weakness",
+      "ko": "나약함의 표시",
+      "example": "Asking for help when you need it is never a sign of weakness.",
+      "exampleKo": "필요할 때 도움을 요청하는 것은 결코 나약함의 표시가 아닙니다."
+    },
+    {
+      "en": "give someone the space",
+      "ko": "~에게 여유(시간)를 주다",
+      "example": "It is important to give yourself the space to make mistakes and learn from them.",
+      "exampleKo": "스스로에게 실수하고 그로부터 배울 수 있는 여유를 주는 것이 중요합니다."
+    },
+    {
+      "en": "find the right direction",
+      "ko": "올바른 방향을 찾다",
+      "example": "A short walk outside often helps me clear my head and find the right direction.",
+      "exampleKo": "가벼운 산책은 종종 머리를 식히고 올바른 방향을 찾는 데 도움이 됩니다."
+    }
+  ]
+}

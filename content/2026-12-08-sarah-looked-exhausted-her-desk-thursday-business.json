@@ -1,0 +1,31 @@
+{
+  "en": "Sarah looked exhausted at her desk on Thursday morning, surrounded by printouts for the quarterly review. Mark noticed her skipping lunch to fix a formatting error in the slides. Instead of just walking past, he grabbed an iced latte from the café downstairs and left it by her keyboard with a short sticky note: \"You've got this. Let me know if you need a second pair of eyes.\" When Sarah saw the drink, she smiled and took a deep breath. That simple gesture turned a stressful morning into a manageable one. Later, Mark even offered to handle her client calls so she could rehearse without interruptions.",
+  "ko": "목요일 아침, 사라는 분기 실적 보고서 출력물에 둘러싸인 채 책상에서 몹시 지쳐 보였습니다. 마크는 그녀가 슬라이드의 서식 오류를 수정하느라 점심까지 거르고 있는 것을 알아차렸습니다. 그는 그냥 지나치는 대신 아래층 카페에서 아이스 라떼를 사 와 그녀의 키보드 옆에 짧은 메모와 함께 두었습니다. \"잘할 수 있어요. 검토할 사람이 필요하면 언제든 말해요.\" 사라는 음료를 보고 미소를 지으며 깊은 숨을 내쉬었습니다. 그 작은 배려 덕분에 스트레스 가득했던 아침이 한결 수월해졌습니다. 나중에 마크는 사라가 방해받지 않고 발표 연습을 할 수 있도록 고객 전화 업무를 대신 처리해 주겠다고 제안까지 했습니다.",
+  "subject": "business",
+  "expressions": [
+    {
+      "en": "a second pair of eyes",
+      "ko": "(오류나 개선점을 찾아줄) 추가적인 검토자, 다른 사람의 눈",
+      "example": "Could you provide a second pair of eyes on this proposal before I email the client?",
+      "exampleKo": "제가 고객에게 이메일을 보내기 전에 이 제안서 한번 검토해 주실 수 있나요?"
+    },
+    {
+      "en": "You've got this.",
+      "ko": "넌 잘해낼 수 있어, 힘내.",
+      "example": "Don't be nervous about the presentation; you've got this!",
+      "exampleKo": "발표 너무 긴장하지 마, 넌 잘해낼 수 있어!"
+    },
+    {
+      "en": "take a deep breath",
+      "ko": "심호흡을 하다, 한숨 돌리다",
+      "example": "Whenever negotiations get tense, I pause and take a deep breath.",
+      "exampleKo": "협상이 긴장될 때마다 저는 잠시 멈추고 심호흡을 합니다."
+    },
+    {
+      "en": "handle",
+      "ko": "(업무나 상황을) 처리하다, 맡다",
+      "example": "I can handle the vendor inquiries while you finish the budget report.",
+      "exampleKo": "당신이 예산 보고서를 마무리하는 동안 제가 공급업체 문의를 처리할 수 있습니다."
+    }
+  ]
+}
