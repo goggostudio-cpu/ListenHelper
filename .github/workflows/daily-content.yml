@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-content-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -22,15 +26,23 @@ jobs:
           python-version: "3.12"
 
       - name: Generate daily content
+        id: generate
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SPEAKING_ENABLED: ${{ vars.DAILY_SPEAKING_ENABLED }}
         run: |
           set -euo pipefail
           START_DATE="$(TZ='Asia/Seoul' date +%F)"
           echo "Generating from ${START_DATE} (KST today)"
-          python scripts/generate_week.py --start "${START_DATE}" --days 8
+          status=0
+          python scripts/generate_week.py --start "${START_DATE}" --days 8 || status=1
+          if [ "${SPEAKING_ENABLED}" = "true" ]; then
+            python scripts/generate_week.py --start "${START_DATE}" --days 8 --types speaking || status=1
+          fi
+          exit "$status"
 
       - name: Commit and push
+        if: ${{ !cancelled() && (steps.generate.outcome == 'success' || steps.generate.outcome == 'failure') }}
         run: |
           set -euo pipefail
           if [ -n "$(git status --porcelain content/)" ]; then

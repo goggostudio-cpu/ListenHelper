@@ -32,6 +32,8 @@ CONTENT_DIR = SCRIPT_DIR.parent / "content"
 ENV_FILE = SCRIPT_DIR / ".env"
 
 DEFAULT_TYPES = ["quote", "story", "knowledge", "business", "essay", "travel", "dialogue"]
+SUPPORTED_TYPES = [*DEFAULT_TYPES, "speaking"]
+ROTATION_START = date(2026, 9, 21)
 DEFAULT_MODEL = "gemini-3.8-flash"
 
 # Fallback models tried when a model name returns HTTP 404 (models are
@@ -44,8 +46,16 @@ MODEL_CANDIDATES = [
 API_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 FILE_NAME_RE = re.compile(
-    r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+-(?:quote|story|knowledge|business|essay|travel|dialogue)\.json$"
+    rf"^(?P<date>\d{{4}}-\d{{2}}-\d{{2}})(?:-(?P<slug>[a-z0-9-]+))?"
+    rf"-(?P<type>{'|'.join(SUPPORTED_TYPES)})\.json$"
 )
+
+SPEAKING_TOPICS = [
+    "집에서 보내는 휴가", "국내여행", "해외여행", "걷기", "조깅", "하이킹",
+    "음악감상", "콘서트", "영화감상", "TV 시청", "쇼핑",
+]
+SPEAKING_SURPRISE_TOPICS = ["날씨", "대중교통", "예약 변경", "분실물"]
+SPEAKING_QUESTION_TYPES = ["description", "routine", "past experience", "comparison", "problem solving"]
 
 DAY_THEMES = [
     "learning and growth",
@@ -155,6 +165,29 @@ JSON schema:
   "expressions": [{{"en": "...", "ko": "...", "example": "...", "exampleKo": ""}}]
 }}
 """,
+    "speaking": BASE_INSTRUCTIONS + """
+Task: write ONE original OPIc practice question and a first-person model answer
+for a learner aiming for Intermediate High or above.
+Use this topic verbatim in the topic field: "{topic}".
+Question type: {question_type}. Ask one focused question in natural English.
+Answer the question directly, build on specific details, and use the time frames
+the question calls for. In a story, explain what happened and how it ended. In a
+comparison, explain the difference. In a problem-solving response, explain what
+the speaker did or would do and why. Avoid fillers such as "um", "uh", and "you know".
+Aim for 10 sentences (9 to 11 allowed) and 150 to 170 English words, about 70 to
+90 seconds at a comfortable practice pace. In both answers, put one sentence per
+line using escaped newline characters in the JSON string. Keep the translated
+sentences aligned with the English sentences in the same order.
+{{
+  "subject": "speaking",
+  "topic": "{topic}",
+  "question": "the English question",
+  "questionKo": "natural Korean translation of the question",
+  "en": "the full English answer",
+  "ko": "the full Korean answer",
+  "expressions": [{{"en": "...", "ko": "...", "example": "..."}}]
+}}
+""",
 }
 DEMO_CONTENT = {
     "quote": {
@@ -234,6 +267,42 @@ DEMO_CONTENT = {
             {"en": "sign up", "ko": "가입하다, 신청하다", "example": "You can sign up for the class on the website."},
         ],
     },
+    "speaking": {
+        "subject": "speaking",
+        "topic": "집에서 보내는 휴가",
+        "question": "Tell me about a vacation you spent at home that turned out better than you expected.",
+        "questionKo": "집에서 보낸 휴가 중 기대보다 더 즐거웠던 경험을 이야기해 주세요.",
+        "en": "\n".join([
+            "Last summer, I took three days off and spent the whole vacation at home, which surprised my friends.",
+            "I had originally planned a short trip, but after a busy month at work, I wanted some time to myself.",
+            "On the first morning, I turned off my alarm and made pancakes with the blueberries I had saved.",
+            "After breakfast, I walked to a little park near my apartment and read under a tree.",
+            "It started to rain that afternoon, so I picked a movie and made popcorn in my kitchen.",
+            "My sister called while I was cooking dinner the next day, and I invited her over.",
+            "We ended up looking through old photos and laughing about our family trips.",
+            "By the last morning, I felt rested and ready to go back to work.",
+            "What I enjoyed most was choosing what to do without checking the time.",
+            "I still love traveling, but now I make room for a quiet break at home, too.",
+        ]),
+        "ko": "\n".join([
+            "지난여름에 사흘 휴가를 내서 집에서만 보냈는데, 친구들은 그 말을 듣고 놀랐어요.",
+            "원래는 가까운 곳으로 여행을 가려 했지만, 회사에서 한 달 동안 바쁘게 일해서 혼자만의 시간이 필요했어요.",
+            "첫날 아침에는 알람을 끄고 아껴 둔 블루베리로 팬케이크를 만들었어요.",
+            "아침을 먹고는 집 근처 작은 공원까지 걸어가서 나무 아래에서 책을 읽었어요.",
+            "그날 오후 비가 오기 시작해서 영화를 한 편 고르고 주방에서 팝콘을 만들었어요.",
+            "다음 날 저녁을 만들고 있는데 자매에게서 전화가 와서 집에 오라고 했어요.",
+            "결국 둘이 옛날 사진을 보면서 가족 여행 이야기에 한참 웃었어요.",
+            "마지막 날 아침에는 충분히 쉰 느낌이 들어 다시 일하러 갈 준비가 됐어요.",
+            "가장 좋았던 건 시간을 확인할 필요 없이 하고 싶은 걸 정할 수 있었다는 점이에요.",
+            "여행을 여전히 좋아하지만, 이제는 집에서 조용히 쉬는 시간도 챙겨요.",
+        ]),
+        "expressions": [
+            {"en": "took three days off", "ko": "사흘 휴가를 냈다", "example": "I took three days off after the conference."},
+            {"en": "some time to myself", "ko": "나 혼자만의 시간", "example": "I went to the park for some time to myself."},
+            {"en": "ended up", "ko": "결국 ~하게 됐다", "example": "We ended up talking until midnight."},
+            {"en": "make room for", "ko": "~을 위한 여유를 마련하다", "example": "I make room for reading before bed."},
+        ],
+    },
 }
 
 
@@ -260,6 +329,17 @@ def get_api_key() -> str | None:
 def next_monday(from_date: date) -> date:
     days_ahead = (7 - from_date.weekday()) % 7
     return from_date + timedelta(days=days_ahead if days_ahead else 7)
+
+
+def speaking_assignment(day: date) -> tuple[str, str]:
+    elapsed_days = (day - ROTATION_START).days
+    rotation, position = divmod(elapsed_days, len(SPEAKING_TOPICS) + 1)
+    if position == len(SPEAKING_TOPICS):
+        topic = SPEAKING_SURPRISE_TOPICS[rotation % len(SPEAKING_SURPRISE_TOPICS)]
+    else:
+        topic = SPEAKING_TOPICS[position]
+    question_type = SPEAKING_QUESTION_TYPES[elapsed_days % len(SPEAKING_QUESTION_TYPES)]
+    return topic, question_type
 
 
 def _post_gemini(url: str, body: dict, timeout: int, retries: int = 3) -> dict:
@@ -373,6 +453,7 @@ WORD_LIMITS = {
     "essay": (90, 180),
     "travel": (70, 130),
     "dialogue": None,
+    "speaking": (150, 170),
 }
 
 
@@ -383,7 +464,9 @@ def validate_expression(expr: dict, index: int, errors: list[str]) -> None:
         errors.append(f"expressions[{index}]: missing 'example'.")
 
 
-def validate_content(ctype: str, data: dict, errors: list[str]) -> None:
+def validate_content(
+    ctype: str, data: dict, errors: list[str], expected_topic: str | None = None
+) -> None:
     if ctype != "dialogue":
         en = str(data.get("en") or "").strip()
         ko = str(data.get("ko") or "").strip()
@@ -394,9 +477,24 @@ def validate_content(ctype: str, data: dict, errors: list[str]) -> None:
             limit = WORD_LIMITS.get(ctype)
             if limit and not (limit[0] <= word_count <= limit[1]):
                 errors.append(f"en word count {word_count} outside expected {limit} for '{ctype}'.")
+    if ctype == "speaking":
+        if data.get("subject") != "speaking":
+            errors.append("'subject' must be 'speaking'.")
+        for field in ("topic", "question", "questionKo", "en", "ko"):
+            if not isinstance(data.get(field), str) or not data[field].strip():
+                errors.append(f"'{field}' must be a non-blank string.")
+        if expected_topic is not None and data.get("topic") != expected_topic:
+            errors.append(f"'topic' must match the scheduled topic: {expected_topic}.")
+        english_lines = sum(bool(line.strip()) for line in en.splitlines())
+        korean_lines = sum(bool(line.strip()) for line in ko.splitlines())
+        if not 9 <= english_lines <= 11:
+            errors.append(f"Expected 9 to 11 English sentences on separate lines, got {english_lines}.")
+        if korean_lines != english_lines:
+            errors.append("The Korean answer must match the English answer line for line.")
     expressions = data.get("expressions") or []
-    if not (3 <= len(expressions) <= 5):
-        errors.append(f"expressions should be 3-5, got {len(expressions)}.")
+    if not isinstance(expressions, list) or not 3 <= len(expressions) <= 5:
+        errors.append("expressions must be an array of 3 to 5 items.")
+        expressions = []
     for i, expr in enumerate(expressions):
         if not isinstance(expr, dict):
             errors.append(f"expressions[{i}] must be an object.")
@@ -454,9 +552,11 @@ def main() -> int:
     args = parser.parse_args()
 
     types = [t for t in (x.strip() for x in args.types.split(",")) if t]
-    unknown = sorted(set(types) - set(DEFAULT_TYPES))
+    if not types:
+        parser.error("--types must specify at least one type.")
+    unknown = sorted(set(types) - set(SUPPORTED_TYPES))
     if unknown:
-        parser.error(f"unknown type(s): {', '.join(unknown)}; allowed: {', '.join(DEFAULT_TYPES)}")
+        parser.error(f"unknown type(s): {', '.join(unknown)}; allowed: {', '.join(SUPPORTED_TYPES)}")
 
     start = date.fromisoformat(args.start) if args.start else next_monday(date.today())
     api_key = None if args.demo else get_api_key()
@@ -468,31 +568,39 @@ def main() -> int:
 
     content_dir = args.content_dir
     content_dir.mkdir(parents=True, exist_ok=True)
-    existing_files = {p.name for p in content_dir.glob("*.json") if p.is_file()}
-    existing_dates = {name[:10] for name in existing_files if FILE_NAME_RE.match(name)}
+    occupied_slots: set[tuple[str, bool]] = set()
     existing_slugs: set[str] = set()
-    for name in existing_files:
-        m = re.match(r"^\d{4}-\d{2}-\d{2}-(.+?)-(?:quote|story|knowledge|business|essay|travel|dialogue)\.json$", name)
-        if m:
-            existing_slugs.add(m.group(1))
+    for file in content_dir.glob("*.json"):
+        metadata = FILE_NAME_RE.fullmatch(file.name)
+        if file.is_file() and metadata:
+            occupied_slots.add((metadata["date"], metadata["type"] == "speaking"))
+            if metadata["slug"]:
+                existing_slugs.add(metadata["slug"])
 
     print(f"Generating {max(args.days, 1)} day(s) starting {start.isoformat()} -> {content_dir}")
     generated, skipped, failed = [], [], []
     for offset in range(max(args.days, 1)):
         day = start + timedelta(days=offset)
         date_str = day.isoformat()
-        if date_str in existing_dates:
+        ctype = types[(day - ROTATION_START).days % len(types)]
+        is_speaking = ctype == "speaking"
+        slot = (date_str, is_speaking)
+        if slot in occupied_slots:
             skipped.append(date_str)
-            print(f"  [SKIP] {date_str}: content already exists")
+            print(f"  [SKIP] {date_str} {ctype}: content already exists for this slot")
             continue
-        ctype = types[offset % len(types)]
-        theme = DAY_THEMES[day.weekday()]
 
+        expected_topic = None
         if args.demo:
             data = demo_content(ctype)
         else:
             try:
-                raw = call_gemini(PROMPTS[ctype].format(theme=theme), args.model, api_key)
+                if is_speaking:
+                    expected_topic, question_type = speaking_assignment(day)
+                    prompt = PROMPTS[ctype].format(topic=expected_topic, question_type=question_type)
+                else:
+                    prompt = PROMPTS[ctype].format(theme=DAY_THEMES[day.weekday()])
+                raw = call_gemini(prompt, args.model, api_key)
                 data = extract_json(raw)
             except Exception as error:  # noqa: BLE001
                 failed.append((date_str, ctype, str(error)))
@@ -500,7 +608,7 @@ def main() -> int:
                 continue
 
         errors: list[str] = []
-        validate_content(ctype, data, errors)
+        validate_content(ctype, data, errors, expected_topic)
         if errors:
             failed.append((date_str, ctype, "; ".join(errors)))
             print(f"  [INVALID] {date_str} {ctype}: {'; '.join(errors)}")
@@ -510,7 +618,7 @@ def main() -> int:
         slug = make_slug(en, ctype, existing_slugs)
         file_name = f"{date_str}-{slug}-{ctype}.json"
         write_content(content_dir, file_name, data)
-        existing_dates.add(date_str)
+        occupied_slots.add(slot)
         generated.append(file_name)
         print(f"  [OK] {file_name}")
 
