@@ -1,0 +1,31 @@
+{
+  "en": "Today was one of those days where nothing went right. By the time I left the office, dark rain clouds covered the sky, and of course, I had left my umbrella at home. I hurried toward the subway station with my head down, clutching a soggy paper grocery bag. Suddenly, the bottom tore open, and oranges rolled across the wet sidewalk. I froze, on the verge of tears from sheer exhaustion. Before I could even react, an elderly woman knelt down beside me, holding her umbrella over my head while gathering the fruit. She handed me a spare tote bag from her purse with a warm smile and said, \"We all have days like this.\" That tiny act of kindness completely turned my day around. It reminded me that a little warmth can easily brighten the gloomiest moments.",
+  "ko": "오늘은 되는 일이 하나도 없는 그런 날이었다. 퇴근할 무렵에는 짙은 비구름이 하늘을 뒤덮었고, 아니나 다를까 우산은 집에 두고 온 상태였다. 나는 젖어가는 종이 식료품 봉투를 꼭 쥔 채 고개를 숙이고 지하철역으로 서둘러 걸어갔다. 그런데 갑자기 봉투 밑바닥이 찢어지더니 오렌지들이 젖은 보도 위로 굴러떨어졌다. 극심한 피로감에 눈물이 왈칵 쏟아질 것 같아 나는 그대로 굳어버렸다. 내가 미처 반응하기도 전에 한 할머니께서 내 옆에 무릎을 꿇고 앉으시더니, 내 머리 위로 우산을 받쳐 들며 과일을 주워주셨다. 할머니는 가방에서 여분의 장바구니를 꺼내 따뜻한 미소와 함께 건네며 \"누구나 이런 날이 있죠\"라고 말씀하셨다. 그 작은 친절 하나가 내 하루를 완전히 바꾸어 놓았다. 작은 온기만으로도 가장 우울한 순간을 얼마든지 밝힐 수 있다는 사실을 다시금 깨달았다.",
+  "subject": "story",
+  "expressions": [
+    {
+      "en": "on the verge of",
+      "ko": "막 ~하려는 참인, 금방이라도 ~할 것 같은",
+      "example": "She was on the verge of giving up when she finally received the job offer.",
+      "exampleKo": "그녀는 막 포기하려던 참에 마침내 채용 제안을 받았다."
+    },
+    {
+      "en": "kneel down",
+      "ko": "무릎을 꿇다, 무릎을 굽히다",
+      "example": "He knelt down on the grass to help the little boy tie his sneakers.",
+      "exampleKo": "그는 어린 소년의 운동화 끈을 묶어주기 위해 잔디 위에 무릎을 굽혔다."
+    },
+    {
+      "en": "turn (something) around",
+      "ko": "~을 호전시키다, 분위기나 상황을 바꾸다",
+      "example": "A quick conversation with a close friend can easily turn a bad day around.",
+      "exampleKo": "친한 친구와의 짧은 대화만으로도 안 좋았던 하루를 쉽게 바꿀 수 있다."
+    },
+    {
+      "en": "act of kindness",
+      "ko": "친절한 행동, 선행",
+      "example": "A simple compliment to a stranger is an easy act of kindness.",
+      "exampleKo": "낯선 사람에게 건네는 소소한 칭찬은 쉽게 베풀 수 있는 친절한 행동이다."
+    }
+  ]
+}

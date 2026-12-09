@@ -1,0 +1,31 @@
+{
+  "en": "Did you know that taking a short walk right after eating can dramatically improve your health? Many people feel sleepy after a heavy meal and head straight for the sofa. However, research shows that walking for just ten to fifteen minutes right after you eat helps your body process blood sugar much faster. This simple habit keeps your insulin levels steady and prevents that sudden afternoon energy crash. You do not need to break a sweat or walk briskly; even a gentle stroll around your living room or office can make a big difference.",
+  "ko": "식사 직후 가볍게 산책하는 것만으로도 건강을 크게 개선할 수 있다는 사실을 알고 계셨나요? 많은 이들이 든든하게 식사를 마친 뒤 졸음을 느끼고 소파로 직행하곤 합니다. 하지만 연구에 따르면 식후 10분에서 15분 정도 걷는 것만으로도 혈당을 훨씬 빠르게 처리하는 데 도움이 된다고 합니다. 이 간단한 습관은 인슐린 수치를 안정적으로 유지해 주며, 오후에 갑작스럽게 찾아오는 피로감을 막아 줍니다. 땀을 흘리거나 빠르게 걸을 필요도 없습니다. 거실이나 사무실 주변을 가볍게 거니는 것만으로도 큰 변화를 만들 수 있습니다.",
+  "subject": "knowledge",
+  "expressions": [
+    {
+      "en": "head straight for",
+      "ko": "~로 곧장 향하다",
+      "example": "After a long flight, I just wanted to head straight for the hotel.",
+      "exampleKo": "긴 비행을 마치고 나니 그저 호텔로 곧장 향하고 싶었다."
+    },
+    {
+      "en": "energy crash",
+      "ko": "급격한 피로감, 에너지 급락",
+      "example": "Eating too much sugary food often leads to a sudden energy crash later.",
+      "exampleKo": "단 음식을 너무 많이 먹으면 나중에 갑작스러운 피로감으로 이어지기 쉽다."
+    },
+    {
+      "en": "break a sweat",
+      "ko": "땀을 흘리다, 애를 쓰다",
+      "example": "The warm-up routine was so gentle that I didn't even break a sweat.",
+      "exampleKo": "준비 운동이 너무 가벼워서 땀조차 나지 않았다."
+    },
+    {
+      "en": "make a big difference",
+      "ko": "큰 차이를 만들다, 큰 도움이 되다",
+      "example": "Getting an extra hour of sleep can make a big difference to your mood.",
+      "exampleKo": "한 시간 더 자는 것만으로도 기분에 큰 차이를 만들 수 있다."
+    }
+  ]
+}
