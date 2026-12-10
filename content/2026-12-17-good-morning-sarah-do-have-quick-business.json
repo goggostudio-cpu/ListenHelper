@@ -1,0 +1,31 @@
+{
+  "en": "Good morning, Sarah. Do you have a quick minute to touch base about the quarterly report? I reviewed the initial draft you sent yesterday, and overall, it looks solid. However, I think we should streamline the client feedback section before we loop in the marketing team. If we can highlight the key takeaways instead of listing every single comment, it will save everyone time during tomorrow's presentation. Let’s make those minor tweaks this morning so we can stay on track with our deadline. I’ll send you my marked-up notes by ten.",
+  "ko": "좋은 아침이에요, 사라. 분기 보고서와 관련해서 잠깐 이야기 나눌 시간 있나요? 어제 보내주신 초안을 검토해 봤는데, 전반적으로 아주 탄탄해 보여요. 다만 마케팅 팀을 참여시키기 전에 고객 피드백 부분을 좀 더 간결하게 정리하면 좋겠습니다. 모든 의견을 일일이 나열하기보다 핵심 요점을 강조한다면 내일 발표 때 모두의 시간을 아낄 수 있을 거예요. 마감 일정을 맞출 수 있도록 오늘 아침에 간단히 수정해 봅시다. 10시까지 제가 검토한 메모를 보내드릴게요.",
+  "subject": "business",
+  "expressions": [
+    {
+      "en": "touch base",
+      "ko": "(상황 확인 및 조율을 위해) 잠깐 이야기하다",
+      "example": "Let's touch base early next week after you review the client's proposal.",
+      "exampleKo": "고객사의 제안서를 검토하신 후 다음 주 초에 다시 이야기 나눠보죠."
+    },
+    {
+      "en": "loop (someone) in",
+      "ko": "(정보 공유나 논의에) ~를 참여시키다",
+      "example": "Please loop me in on any further email updates regarding this contract.",
+      "exampleKo": "이 계약 건과 관련해 추가 이메일 업데이트가 있으면 저도 포함해 주세요."
+    },
+    {
+      "en": "key takeaways",
+      "ko": "핵심 요점, 주된 시사점",
+      "example": "The final slide should highlight three key takeaways from the market survey.",
+      "exampleKo": "마지막 슬라이드에는 시장 조사에서 도출된 세 가지 핵심 요점을 강조해야 합니다."
+    },
+    {
+      "en": "stay on track",
+      "ko": "일정에 맞춰 순조롭게 진행되다",
+      "example": "Frequent check-ins helped our remote team stay on track with product launch dates.",
+      "exampleKo": "잦은 중간 점검 덕분에 원격 근무 팀이 제품 출시 일정에 맞춰 순조롭게 진행할 수 있었습니다."
+    }
+  ]
+}
