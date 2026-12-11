@@ -1,0 +1,31 @@
+{
+  "en": "Looking out the window tonight, I find myself thinking back to a quiet alley I stumbled upon in Lisbon last year. At the time, my phone battery was dead, and I felt completely lost. Yet, that unexpected detour led me to a small bakery filled with the scent of warm cinnamon and friendly chatter. Traveling often reminds me that the best moments rarely follow a strict plan. Stepping out of my comfort zone feels intimidating at first, but it gently shakes off the dust of everyday routine. It teaches me to be present, to trust strangers, and to embrace small uncertainties. As I get ready for bed, I realize that even back home, a fresh perspective can turn an ordinary evening into an adventure.",
+  "ko": "오늘 밤 창밖을 바라보다 문득 작년 리스본에서 우연히 마주쳤던 조용한 골목길이 떠오릅니다. 그땐 휴대폰 배터리마저 다 닳아 완전히 길을 잃은 기분이었죠. 하지만 그 뜻밖의 우회로 덕분에 따뜻한 계피 향과 정겨운 이야기 소리가 가득한 작은 빵집을 발견할 수 있었습니다. 여행은 가장 멋진 순간들이 결코 빽빽한 계획대로만 흘러가지 않는다는 사실을 종종 일깨워 줍니다. 익숙한 안락함을 벗어나는 일은 처음에는 두렵게 느껴지지만, 일상의 먼지를 부드럽게 털어내 줍니다. 현재에 온전히 머물고, 낯선 이를 신뢰하며, 소소한 불확실성을 유연하게 받아들이는 법을 가르쳐 주죠. 잠자리에 들 준비를 하며 깨닫습니다. 이곳 일상 속에서도 새로운 시선만 있다면 평범한 저녁 역시 얼마든지 작은 모험이 될 수 있다는 것을요.",
+  "subject": "essay",
+  "expressions": [
+    {
+      "en": "stumble upon",
+      "ko": "우연히 발견하다, 마주치다",
+      "example": "While browsing the second-hand bookstore, I stumbled upon a rare collection of poems.",
+      "exampleKo": "중고 서점을 둘러보다가 우연히 희귀한 시집 한 권을 발견했다."
+    },
+    {
+      "en": "step out of one's comfort zone",
+      "ko": "익숙한 안식처(안주하는 영역)에서 벗어나다",
+      "example": "Traveling alone for the first time pushed me to step out of my comfort zone.",
+      "exampleKo": "처음으로 혼자 여행을 떠나면서 익숙하고 편안한 영역 밖으로 과감히 나설 수 있었다."
+    },
+    {
+      "en": "shake off",
+      "ko": "(부정적인 기분이나 일상을) 털어내다, 떨쳐버리다",
+      "example": "A brisk evening walk helps me shake off the stress from a long workday.",
+      "exampleKo": "저녁에 가볍게 산책하면 길고 고단했던 하루의 스트레스를 털어내는 데 도움이 된다."
+    },
+    {
+      "en": "embrace",
+      "ko": "(변화나 불확실성 등을) 기꺼이 받아들이다, 포용하다",
+      "example": "Instead of worrying about the future, try to embrace new challenges with an open mind.",
+      "exampleKo": "미래를 걱정하기보다는 열린 마음으로 새로운 도전을 기꺼이 받아들여 보세요."
+    }
+  ]
+}
