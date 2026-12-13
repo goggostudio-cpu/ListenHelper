@@ -1,0 +1,61 @@
+{
+  "subject": "dialogue",
+  "lines": [
+    {
+      "speaker": "A",
+      "en": "You've been working non-stop all week. Are you taking any time to breathe?",
+      "ko": "이번 주 내내 쉬지 않고 일하셨잖아요. 좀 숨 돌릴 시간은 있으세요?"
+    },
+    {
+      "speaker": "B",
+      "en": "Honestly, I feel completely drained. I need to take a step back and recharge.",
+      "ko": "솔직히 완전히 방전된 기분이에요. 한 걸음 물러나서 재충전할 시간이 필요해요."
+    },
+    {
+      "speaker": "A",
+      "en": "Sometimes you just have to unplug for a day and clear your head.",
+      "ko": "가끔은 하루쯤 모든 연결을 끊고 머리를 식힐 필요가 있어요."
+    },
+    {
+      "speaker": "B",
+      "en": "You're right. I've been so focused on work that I forgot to check in with myself.",
+      "ko": "맞아요. 일에만 너무 몰두하다 보니 제 마음 상태를 살피는 걸 잊고 있었네요."
+    },
+    {
+      "speaker": "A",
+      "en": "A quiet weekend doing nothing might be exactly what you need.",
+      "ko": "아무것도 안 하고 조용히 보내는 주말이 지금 딱 필요한 처방일지도 몰라요."
+    },
+    {
+      "speaker": "B",
+      "en": "I'll try that. It's time to slow down and reflect on what really matters.",
+      "ko": "그렇게 해봐야겠어요. 이제는 속도를 늦추고 진짜 중요한 게 뭔지 돌아볼 때인 것 같아요."
+    }
+  ],
+  "expressions": [
+    {
+      "en": "take a step back",
+      "ko": "한 걸음 물러서다, 잠시 거리를 두고 생각하다",
+      "example": "When a project gets stressful, it helps to take a step back and see the bigger picture.",
+      "exampleKo": "프로젝트 때문에 스트레스가 쌓일 때는 한 걸음 물러서서 큰 그림을 보는 것이 도움이 됩니다."
+    },
+    {
+      "en": "clear one's head",
+      "ko": "머리를 식히다, 생각을 정리하다",
+      "example": "A brisk walk in the crisp morning air always clears my head.",
+      "exampleKo": "상쾌한 아침 공기를 마시며 빠르게 걷는 것은 늘 머리를 맑게 식혀 줍니다."
+    },
+    {
+      "en": "check in with oneself",
+      "ko": "스스로의 감정이나 상태를 돌아보다",
+      "example": "Set aside five minutes each evening to check in with yourself.",
+      "exampleKo": "매일 저녁 5분 정도 시간을 내어 자신의 마음 상태를 돌아보세요."
+    },
+    {
+      "en": "slow down",
+      "ko": "속도를 늦추다, 여유를 갖다",
+      "example": "Life moves fast in the city, so I try to slow down on Sundays.",
+      "exampleKo": "도시에서의 삶은 빠르게 흘러가기 때문에 일요일에는 여유를 가지려고 노력해요."
+    }
+  ]
+}
