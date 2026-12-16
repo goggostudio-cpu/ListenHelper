@@ -1,0 +1,37 @@
+{
+  "en": "Today was one of those days where everything felt slightly off. I missed my morning alarm, spilled coffee on my desk, and left work feeling completely drained. On my way home, I stopped by a small bakery to pick up some bread for dinner. As I paid, the cashier smiled warmly and slipped a warm chocolate cookie into my bag. 'On the house,' she whispered, 'you look like you could use a little treat.' That tiny gesture instantly lifted my spirits. Walking home in the evening chill, I realized how much power a simple act of kindness holds. It costs nothing, yet it completely turned my rough day around.",
+  "ko": "오늘은 왠지 모든 게 삐걱거리는 그런 날이었다. 아침 알람을 놓쳤고, 책상에 커피를 쏟았으며, 완전히 기진맥진한 채 퇴근했다. 집으로 가는 길에 저녁으로 먹을 빵을 사려고 작은 빵집에 들렀다. 계산을 하는데 직원이 다정하게 미소를 지으며 내 가방에 따뜻한 초콜릿 쿠키 하나를 쏙 넣어 주었다. '서비스예요. 기분 전환이 좀 필요해 보이셔서요.' 그녀가 조용히 말했다. 그 작은 배려가 순식간에 내 기분을 북돋아 주었다. 쌀쌀한 저녁 공기를 맞으며 집으로 걸어오는 동안, 소소한 친절이 얼마나 큰 힘을 지녔는지 깨달았다. 돈 한 푼 들지 않지만, 엉망이었던 내 하루를 완전히 바꾸어 놓았다.",
+  "subject": "story",
+  "expressions": [
+    {
+      "en": "feel slightly off",
+      "ko": "어딘가 평소와 다르다, 컨디션이 조금 안 좋다",
+      "example": "I felt slightly off all morning, so I decided to take a short nap.",
+      "exampleKo": "오전 내내 몸이 찌뿌둥해서 잠깐 낮잠을 자기로 했다."
+    },
+    {
+      "en": "completely drained",
+      "ko": "완전히 기진맥진한, 진이 다 빠진",
+      "example": "After a ten-hour shift, she came home feeling completely drained.",
+      "exampleKo": "10시간의 교대 근무를 마친 후, 그녀는 완전히 진이 빠진 채 집에 돌아왔다."
+    },
+    {
+      "en": "on the house",
+      "ko": "가게에서 무료로 주는 (서비스인)",
+      "example": "The manager apologized for the delay and said our drinks were on the house.",
+      "exampleKo": "매니저는 늦어져서 죄송하다고 사과하며 음료를 무료로 제공하겠다고 말했다."
+    },
+    {
+      "en": "lift one's spirits",
+      "ko": "~의 기분을 북돋우다, 활기를 주다",
+      "example": "A surprise phone call from my best friend really lifted my spirits.",
+      "exampleKo": "가장 친한 친구의 깜짝 전화 한 통이 내 기분을 정말 북돋아 주었다."
+    },
+    {
+      "en": "turn (something) around",
+      "ko": "(상황·기분 등을) 호전시키다, 좋게 바꾸다",
+      "example": "His encouraging words helped turn my bad mood around.",
+      "exampleKo": "그의 따뜻한 격려가 가라앉아 있던 내 기분을 돌려놓는 데 큰 도움이 되었다."
+    }
+  ]
+}

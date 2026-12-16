@@ -1,0 +1,31 @@
+{
+  "en": "Taking a 'coffee nap' might sound strange, but science shows it can give you a serious energy boost. When you drink a cup of coffee and immediately take a 20-minute nap, you wake up feeling much more refreshed than after coffee or a nap alone. Caffeine takes roughly twenty minutes to reach your brain and block adenosine, a chemical that makes you feel tired. As you sleep, your body naturally clears out tiredness, allowing the caffeine to kick in right as you wake up. It is an effective habit to power through an afternoon slump.",
+  "ko": "'커피 낮잠(커피 냅)'이라는 말이 생소하게 들릴 수 있지만, 과학적 연구에 따르면 이는 상당한 에너지 충전 효과를 줍니다. 커피 한 잔을 마신 뒤 곧바로 20분간 낮잠을 자면, 커피만 마시거나 낮잠만 잘 때보다 훨씬 더 개운하게 일어날 수 있습니다. 카페인이 뇌에 도달해 피로를 유발하는 화학 물질인 아데노신을 차단하는 데는 약 20분이 걸립니다. 잠을 자는 동안 우리 몸은 자연스럽게 피로를 씻어내어, 잠에서 깨어나는 순간 카페인이 본격적으로 효과를 발휘하도록 돕습니다. 오후의 나른함을 이겨내는 데 아주 효과적인 습관입니다.",
+  "subject": "knowledge",
+  "expressions": [
+    {
+      "en": "energy boost",
+      "ko": "에너지 충전, 활력 증진",
+      "example": "A quick morning stretch can give you a great energy boost for the whole day.",
+      "exampleKo": "아침에 하는 간단한 스트레칭은 하루 종일 훌륭한 에너지 충전 효과를 줄 수 있습니다."
+    },
+    {
+      "en": "kick in",
+      "ko": "(효과나 약효가) 나타나기 시작하다",
+      "example": "I took a painkiller an hour ago, and it is finally starting to kick in.",
+      "exampleKo": "한 시간 전에 진통제를 먹었는데, 이제야 서서히 효과가 나타나기 시작하네요."
+    },
+    {
+      "en": "power through",
+      "ko": "~을 힘내서 해내다, 참고 버텨내다",
+      "example": "Even though she was exhausted, she managed to power through the rest of the workday.",
+      "exampleKo": "그녀는 몹시 피곤했지만, 남은 근무 시간을 간신히 버텨냈습니다."
+    },
+    {
+      "en": "afternoon slump",
+      "ko": "오후의 나른함, 식곤증",
+      "example": "Many office workers grab an iced Americano to survive the dreaded afternoon slump.",
+      "exampleKo": "많은 직장인들이 두려운 오후의 식곤증을 버텨내기 위해 아이스 아메리카노를 마십니다."
+    }
+  ]
+}
