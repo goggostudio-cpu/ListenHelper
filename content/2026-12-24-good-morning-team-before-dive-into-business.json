@@ -1,0 +1,31 @@
+{
+  "en": "Good morning, team. Before we dive into today's agenda, I'd like to touch base on the client presentation scheduled for Thursday. Sarah, have you had a chance to look over the revised budget figures? We need to make sure we're all on the same page before sending them out. I noticed a few discrepancies in the marketing projection, so let's iron those out this afternoon. Also, please keep in mind that the client requested a concise summary, not a fifty-page deck. Let's touch up the executive summary and wrap this up by tomorrow afternoon. Any questions so far?",
+  "ko": "팀원 여러분, 좋은 아침입니다. 오늘 안건을 본격적으로 다루기 전에, 목요일로 예정된 고객사 프레젠테이션에 대해 간단히 이야기 나누고 싶습니다. 사라 씨, 수정된 예산 수치를 살펴볼 시간이 있었나요? 자료를 발송하기 전에 우리 의견을 확실히 일치시켜 둘 필요가 있습니다. 마케팅 예상치에 몇 가지 맞지 않는 부분이 보여서 오늘 오후에 그 점들을 조율해보죠. 또한 고객사가 50페이지짜리 방대한 자료가 아닌 간결한 요약본을 요청했다는 점도 명심해 주세요. 요약본을 다듬어서 내일 오후까지 이 건을 마무리합시다. 여기까지 질문 있으신가요?",
+  "subject": "business",
+  "expressions": [
+    {
+      "en": "touch base",
+      "ko": "간단히 이야기하다, 상황을 확인하다",
+      "example": "Let's touch base early next week to discuss the client's feedback.",
+      "exampleKo": "고객사의 피드백에 대해 논의하게 다음 주 초에 간단히 이야기합시다."
+    },
+    {
+      "en": "on the same page",
+      "ko": "의견이 일치하는, 같은 생각을 가진",
+      "example": "Before we talk to the stakeholders, let's make sure the whole team is on the same page.",
+      "exampleKo": "이해관계자들과 이야기하기 전에 팀 전체의 의견을 확실히 일치시켜 둡시다."
+    },
+    {
+      "en": "iron out",
+      "ko": "(문제나 이견을) 해결하다, 조율하다",
+      "example": "We had a brief meeting to iron out the remaining contract details.",
+      "exampleKo": "우리는 남아 있는 계약 세부 사항을 조율하기 위해 짧은 미팅을 가졌습니다."
+    },
+    {
+      "en": "wrap up",
+      "ko": "마무리 짓다, 끝내다",
+      "example": "If everyone agrees, let's wrap up the meeting and get back to work.",
+      "exampleKo": "모두 동의하신다면 회의를 마무리하고 각자 업무로 복귀합시다."
+    }
+  ]
+}
