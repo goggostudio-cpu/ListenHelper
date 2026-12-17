@@ -1,0 +1,31 @@
+{
+  "en": "Tonight, looking through photos from my last trip, I realized that the moments I treasure most were never on my itinerary. It wasn’t the famous landmarks or the fancy meals that stayed with me. Instead, I remember getting caught in a sudden rain shower and sharing an umbrella with a kind stranger, laughing over warm street food. Traveling pushes us out of our comfort zone, but it also gives us permission to slow down and see the world with fresh eyes. In our busy daily routines, we often forget how curious we can be. Stepping into an unfamiliar place doesn’t just show us new streets; it quietly reminds us who we are when all our usual labels are stripped away.",
+  "ko": "오늘 밤 지난 여행 사진들을 둘러보다가, 가장 소중하게 남은 순간들은 여행 계획표에 없었던 일들이었다는 걸 깨달았습니다. 마음에 오래 남은 것은 유명한 명소나 근사한 식사가 아니었습니다. 그보다는 갑작스러운 소나기를 만나 따뜻한 길거리 음식을 먹으며 친절한 낯선 이와 우산을 나눠 썼던 기억이 떠오릅니다. 여행은 우리를 익숙한 안락함 밖으로 밀어내기도 하지만, 속도를 늦추고 세상을 새로운 시선으로 바라볼 수 있게 해 줍니다. 바쁜 일상 속에서 우리는 스스로가 얼마나 호기심 많은지 잊고 살곤 합니다. 낯선 공간에 발을 들이는 것은 새로운 풍경을 마주하는 것을 넘어, 평소의 수식어를 다 떼어냈을 때의 내가 누구인지를 가만히 일깨워 줍니다.",
+  "subject": "essay",
+  "expressions": [
+    {
+      "en": "stay with someone",
+      "ko": "(기억·인상 등이) 마음에 남다",
+      "example": "His thoughtful advice stayed with me long after the conversation ended.",
+      "exampleKo": "그의 사려 깊은 조언은 대화가 끝난 후에도 오랫동안 내 마음에 남았다."
+    },
+    {
+      "en": "push someone out of one's comfort zone",
+      "ko": "~를 익숙하고 편안한 영역 밖으로 이끌어내다",
+      "example": "Taking public speaking classes really pushed me out of my comfort zone.",
+      "exampleKo": "대중 연설 수업을 듣는 것은 나를 익숙한 편안함에서 벗어나 도전하게 만들었다."
+    },
+    {
+      "en": "see something with fresh eyes",
+      "ko": "새로운 시각으로 바라보다",
+      "example": "After a good night's sleep, I was able to see the project with fresh eyes.",
+      "exampleKo": "푹 자고 일어난 후, 나는 그 프로젝트를 새로운 시각으로 볼 수 있었다."
+    },
+    {
+      "en": "step into",
+      "ko": "(장소나 새로운 환경에) 발을 들이다",
+      "example": "I felt a mix of excitement and fear as I stepped into the new office.",
+      "exampleKo": "새로운 사무실에 발을 들이며 나는 설렘과 두려움이 뒤섞인 감정을 느꼈다."
+    }
+  ]
+}
