@@ -1,0 +1,66 @@
+{
+  "subject": "dialogue",
+  "lines": [
+    {
+      "speaker": "A",
+      "en": "You look so much more relaxed today. Did you finally get some downtime?",
+      "ko": "오늘 훨씬 편안해 보여요. 드디어 좀 쉬는 시간을 가졌나요?"
+    },
+    {
+      "speaker": "B",
+      "en": "Yeah, I stayed off my phone all weekend and just took a breather.",
+      "ko": "네, 주말 내내 휴대폰도 멀리하고 그저 한숨 돌렸어요."
+    },
+    {
+      "speaker": "A",
+      "en": "That sounds amazing. Sometimes you really need to disconnect to clear your head.",
+      "ko": "정말 좋았겠네요. 머리를 식히려면 가끔은 정말 모든 것과 단절될 필요가 있죠."
+    },
+    {
+      "speaker": "B",
+      "en": "Exactly. It gave me time to look back on how crazy this past month was.",
+      "ko": "맞아요. 지난 한 달이 얼마나 정신없이 지나갔는지 차분히 되돌아볼 시간이 생겼거든요."
+    },
+    {
+      "speaker": "A",
+      "en": "Did you figure out any changes you want to make?",
+      "ko": "앞으로 바꾸고 싶은 점이라도 찾았어요?"
+    },
+    {
+      "speaker": "B",
+      "en": "Definitely. I realized I need to slow down before I burn myself out.",
+      "ko": "그럼요. 완전히 방전되기 전에 속도를 좀 늦춰야겠다는 걸 깨달았어요."
+    },
+    {
+      "speaker": "A",
+      "en": "Good for you. Taking care of yourself should always come first.",
+      "ko": "잘 생각했어요. 스스로를 돌보는 일이 언제나 최우선이어야죠."
+    }
+  ],
+  "expressions": [
+    {
+      "en": "get some downtime",
+      "ko": "휴식 시간을 갖다",
+      "example": "After weeks of overtime, she finally got some downtime to read a book.",
+      "exampleKo": "몇 주간의 야근 끝에 그녀는 마침내 책을 읽을 여유 시간을 가졌다."
+    },
+    {
+      "en": "take a breather",
+      "ko": "한숨 돌리다, 잠깐 쉬다",
+      "example": "Let's stop hiking for a minute and take a breather by the stream.",
+      "exampleKo": "하이킹을 잠깐 멈추고 시냇가 옆에서 한숨 돌리자."
+    },
+    {
+      "en": "clear one's head",
+      "ko": "머리를 식히다, 생각을 정리하다",
+      "example": "A brisk walk in the park always helps me clear my head.",
+      "exampleKo": "공원에서 상쾌하게 산책하면 항상 머리를 식히는 데 도움이 된다."
+    },
+    {
+      "en": "look back on",
+      "ko": "~을 되돌아보다",
+      "example": "It is important to look back on your past achievements when you feel discouraged.",
+      "exampleKo": "의기소침해질 때는 과거에 이뤄낸 성과들을 되돌아보는 것이 중요하다."
+    }
+  ]
+}

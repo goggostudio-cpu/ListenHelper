@@ -1,0 +1,31 @@
+{
+  "en": "Real growth rarely feels like a sudden breakthrough; it usually looks like showing up on ordinary days and quietly trying again. Every small effort you make today is steadily building the confidence you will need tomorrow.",
+  "ko": "진정한 성장은 갑작스러운 도약처럼 느껴지는 경우가 드뭅니다. 보통은 평범한 날에도 묵묵히 자리를 지키며 다시 시도하는 모습에 가깝죠. 오늘 당신이 기울이는 모든 작은 노력이 내일 필요할 자신감을 차곡차곡 쌓아가고 있습니다.",
+  "subject": "quote",
+  "expressions": [
+    {
+      "en": "rarely feels like",
+      "ko": "좀처럼 ~처럼 느껴지지 않다",
+      "example": "Progress rarely feels like a straight line when you are working on a big goal.",
+      "exampleKo": "큰 목표를 향해 나아갈 때 발전은 좀처럼 직선적인 과정처럼 느껴지지 않는다."
+    },
+    {
+      "en": "show up",
+      "ko": "(꾸준히) 자리를 지키다, 출석하다, 임하다",
+      "example": "Half of the battle is simply deciding to show up every single morning.",
+      "exampleKo": "싸움의 절반은 그저 매일 아침 꾸준히 임하겠다고 결심하는 것이다."
+    },
+    {
+      "en": "sudden breakthrough",
+      "ko": "갑작스러운 도약, 뜻밖의 돌파구",
+      "example": "You do not need a sudden breakthrough to make meaningful changes in your routine.",
+      "exampleKo": "일과에 의미 있는 변화를 만들기 위해 갑작스러운 돌파구가 필요한 것은 아니다."
+    },
+    {
+      "en": "build confidence",
+      "ko": "자신감을 쌓다, 키우다",
+      "example": "Practicing short conversations daily helped her slowly build confidence in English.",
+      "exampleKo": "매일 짧은 대화를 연습한 덕분에 그녀는 영어에 대한 자신감을 서서히 키울 수 있었다."
+    }
+  ]
+}
