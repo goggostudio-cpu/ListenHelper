@@ -1,0 +1,31 @@
+{
+  "en": "It was pouring this morning, and my umbrella flipped inside out the moment I stepped off the bus. By the time I reached the coffee shop near my office, I was completely soaked and running late for an important meeting. Frustrated, I ordered my usual iced latte, only to realize my phone had died and I didn't have my physical wallet with me. As I began to apologize and cancel the order, the stranger behind me stepped forward and tapped her card against the reader. \"Don't worry about it,\" she smiled warmly. \"We've all had days like this.\" That tiny act of generosity completely turned my rough morning around. It reminded me that small gestures can carry immense warmth, and I promised myself I would pay it forward soon.",
+  "ko": "오늘 아침 비가 쏟아졌는데, 버스에서 내리자마자 우산이 뒤집어져 버렸다. 회사 근처 카페에 도착했을 때는 이미 온몸이 흠뻑 젖어 있었고 중요한 회의에도 늦을 판이었다. 짜증이 잔뜩 난 채로 평소 마시던 아이스 라테를 주문했는데, 휴대전화 배터리는 꺼져 있고 실물 지갑도 없다는 사실을 뒤늦게 깨달았다. 죄송하다고 사과하며 주문을 취소하려던 순간, 뒤에 서 있던 낯선 분이 앞으로 나와 단말기에 카드를 댔다. \"괜찮아요, 다들 이런 날 있잖아요.\" 그분이 따뜻하게 미소 지으며 말했다. 그 작은 친절 하나가 엉망이었던 내 아침을 완전히 바꿔놓았다. 소소한 배려가 얼마나 큰 따스함을 전할 수 있는지 새삼 깨달았고, 나 역시 조만간 누군가에게 이 친절을 베풀어야겠다고 다짐했다.",
+  "subject": "story",
+  "expressions": [
+    {
+      "en": "run late",
+      "ko": "(시간에) 늦다, 늦어지다",
+      "example": "I need to leave right now because I'm running late for a doctor's appointment.",
+      "exampleKo": "병원 예약 시간에 늦어서 지금 당장 출발해야 해."
+    },
+    {
+      "en": "only to realize",
+      "ko": "결국 ~임을 깨닫다",
+      "example": "She rushed to the train station, only to realize she had left her ticket at home.",
+      "exampleKo": "그녀는 기차역으로 서둘러 달려갔지만, 결국 표를 집에 두고 왔음을 깨달았다."
+    },
+    {
+      "en": "turn around",
+      "ko": "(상황·기분 등을) 호전시키다, 바꾸다",
+      "example": "A hot cup of tea and a short walk helped turn my bad day around.",
+      "exampleKo": "따뜻한 차 한 잔과 짧은 산책 덕분에 안 좋았던 하루가 기분 좋게 바뀌었다."
+    },
+    {
+      "en": "pay it forward",
+      "ko": "(받은 친절을) 다른 사람에게 베풀다",
+      "example": "When someone does something nice for you, the best response is to pay it forward.",
+      "exampleKo": "누군가 당신에게 친절을 베풀었을 때, 가장 좋은 보답은 그 친절을 또 다른 사람에게 베푸는 것이다."
+    }
+  ]
+}
