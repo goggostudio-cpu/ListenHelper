@@ -1,0 +1,31 @@
+{
+  "en": "Did you know that taking a \"coffee nap\" can boost your energy much more than coffee alone? To do this, you quickly drink a cup of coffee and immediately lie down for a twenty-minute rest. Caffeine takes about twenty minutes to reach your brain and block the chemicals that make you feel tired. Meanwhile, a short nap naturally clears those same chemicals. When you wake up, the caffeine kicks in right on time, leaving you feeling refreshed and fully alert for the rest of the day.",
+  "ko": "'커피 냅(coffee nap)'을 자는 것이 커피만 마시는 것보다 에너지를 훨씬 더 많이 끌어올릴 수 있다는 사실을 알고 계셨나요? 방법은 간단합니다. 커피 한 잔을 빠르게 마신 뒤 바로 누워 20분 정도 휴식을 취하는 것입니다. 카페인이 뇌에 도달해 피로감을 유발하는 화학 물질을 차단하는 데는 약 20분이 걸립니다. 그동안 짧은 낮잠은 그 물질들을 자연스럽게 없애 줍니다. 잠에서 깰 때쯤 카페인 효과가 때마침 나타나면서, 남은 하루를 상쾌하고 또렷한 정신으로 보낼 수 있게 됩니다.",
+  "subject": "knowledge",
+  "expressions": [
+    {
+      "en": "boost one's energy",
+      "ko": "활력을 북돋우다, 에너지를 끌어올리다",
+      "example": "A brisk morning walk is a great way to boost your energy before work.",
+      "exampleKo": "아침에 활기차게 걷는 것은 출근 전 에너지를 끌어올리는 좋은 방법입니다."
+    },
+    {
+      "en": "lie down",
+      "ko": "눕다",
+      "example": "If you have a headache, lie down in a dark room for a little while.",
+      "exampleKo": "두통이 있다면 어두운 방에 잠시 누워 있으세요."
+    },
+    {
+      "en": "kick in",
+      "ko": "(효과가) 나타나기 시작하다",
+      "example": "The pain medicine usually takes around thirty minutes to kick in.",
+      "exampleKo": "진통제는 대개 30분 정도 지나야 효과가 나타나기 시작합니다."
+    },
+    {
+      "en": "right on time",
+      "ko": "때맞춰, 제시간에",
+      "example": "Thanks to the clear traffic, we arrived at the airport right on time.",
+      "exampleKo": "교통 흐름이 원활했던 덕분에 우리는 공항에 딱 맞춰 도착했습니다."
+    }
+  ]
+}
