@@ -1,0 +1,31 @@
+{
+  "en": "Hey Minho, do you have a quick minute? I wanted to touch base before this afternoon's client meeting. I went over the updated slide deck, and overall, it looks solid. However, I think we should streamline the financial section so we don't overwhelm them with numbers. If it's okay with you, I'll walk them through the market research, and then you can take the floor for the product roadmap. Let's make sure we're on the same page regarding the rollout timeline, too. Does that sound like a plan to you?",
+  "ko": "민호 씨, 잠깐 시간 있으세요? 오늘 오후 고객 미팅 전에 이야기 좀 나누고 싶어서요. 업데이트된 발표 자료를 검토해 봤는데, 전반적으로 아주 탄탄해 보여요. 다만 숫자로 너무 부담을 주지 않도록 재무 파트는 좀 더 간소화하는 게 좋을 것 같아요. 괜찮으시다면 제가 시장 조사 파트를 설명해 드리고, 이어서 민호 씨가 제품 로드맵 발표를 맡아주시면 어떨까요? 출시 일정에 대해서도 서로 의견이 일치하는지 확실히 짚고 넘어가고요. 이렇게 진행해도 괜찮을까요?",
+  "subject": "business",
+  "expressions": [
+    {
+      "en": "touch base",
+      "ko": "(현황 공유나 확인을 위해) 잠깐 이야기를 나누다",
+      "example": "Let's touch base tomorrow morning to finalize the contract details.",
+      "exampleKo": "계약 세부 사항을 마무리하기 위해 내일 아침에 간단히 이야기 나눠요."
+    },
+    {
+      "en": "walk someone through",
+      "ko": "~에게 차근차근 설명하다[안내하다]",
+      "example": "Could you walk me through the new software setup process?",
+      "exampleKo": "새 소프트웨어 설정 과정을 차근차근 설명해 주실 수 있나요?"
+    },
+    {
+      "en": "take the floor",
+      "ko": "발언권을 얻다, 발표하다",
+      "example": "After the CEO finished her opening remarks, the head of sales took the floor.",
+      "exampleKo": "대표의 개회사가 끝난 후, 영업 총괄이 발언권을 얻어 발표를 시작했습니다."
+    },
+    {
+      "en": "on the same page",
+      "ko": "의견이 일치하는, 이해를 같이하는",
+      "example": "We need a quick team sync to ensure everyone is on the same page.",
+      "exampleKo": "모두가 같은 생각으로 일하고 있는지 확인하기 위해 짧은 팀 미팅이 필요합니다."
+    }
+  ]
+}
