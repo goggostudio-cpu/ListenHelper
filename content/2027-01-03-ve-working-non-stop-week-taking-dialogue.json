@@ -1,0 +1,66 @@
+{
+  "subject": "dialogue",
+  "lines": [
+    {
+      "speaker": "A",
+      "en": "You've been working non-stop this week. Are you taking any time off this weekend?",
+      "ko": "이번 주 내내 쉼 없이 일했잖아. 이번 주말에는 좀 쉬어?"
+    },
+    {
+      "speaker": "B",
+      "en": "Yeah, I decided to clear my schedule. I really need to catch my breath.",
+      "ko": "응, 일정을 다 비워두기로 했어. 정말 숨 좀 돌려야겠더라고."
+    },
+    {
+      "speaker": "A",
+      "en": "Good call. When was the last time you actually slowed down and unplugged?",
+      "ko": "잘 생각했어. 마지막으로 여유를 갖고 연락도 다 끊어본 게 언제야?"
+    },
+    {
+      "speaker": "B",
+      "en": "Honestly, I can't even remember. My mind has been racing for months.",
+      "ko": "솔직히 기억도 안 나. 몇 달 동안 머릿속이 쉴 새 없이 복잡했거든."
+    },
+    {
+      "speaker": "A",
+      "en": "Sometimes taking a step back is the best way to figure out what really matters.",
+      "ko": "가끔은 한 걸음 물러서는 게 진짜 중요한 게 뭔지 깨닫는 최고의 방법이지."
+    },
+    {
+      "speaker": "B",
+      "en": "Exactly. I'm just going to sleep in, write in my journal, and recharge my batteries.",
+      "ko": "맞아. 그냥 늦잠도 자고 일기도 쓰면서 재충전하려고 해."
+    },
+    {
+      "speaker": "A",
+      "en": "That sounds like a wonderful reset. Enjoy your quiet time!",
+      "ko": "완벽한 휴식 계획이네. 조용한 시간 잘 보내!"
+    }
+  ],
+  "expressions": [
+    {
+      "en": "clear one's schedule",
+      "ko": "일정을 비우다",
+      "example": "I had to clear my schedule on Friday to deal with a family matter.",
+      "exampleKo": "집안일이 생겨서 금요일 일정을 전부 비워야 했어요."
+    },
+    {
+      "en": "catch one's breath",
+      "ko": "숨을 돌리다, 여유를 찾다",
+      "example": "Let's sit on the bench for a few minutes so we can catch our breath.",
+      "exampleKo": "숨 좀 돌릴 수 있게 벤치에 잠깐 앉아 있자."
+    },
+    {
+      "en": "take a step back",
+      "ko": "한 걸음 물러서서 보다",
+      "example": "Before making a final decision, take a step back and consider all your options.",
+      "exampleKo": "최종 결정을 내리기 전에 한 걸음 물러서서 모든 선택지를 고려해 보세요."
+    },
+    {
+      "en": "recharge one's batteries",
+      "ko": "재충전하다, 기운을 회복하다",
+      "example": "A short walk in the park always helps me recharge my batteries.",
+      "exampleKo": "공원에서 잠깐 산책하는 건 언제나 제게 재충전이 돼요."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "en": "When traveling abroad, one of the best ways to understand local culture is through street food. In Taiwan, bustling night markets offer far more than just a quick bite. They serve as open-air living rooms where generations gather after dark. If you want to eat like a local, look for stalls with the longest lines of residents, not just tourists. Don't be afraid to step out of your comfort zone and try unfamiliar dishes, even if you can't read the menu. A friendly smile and pointing to what someone else is eating often lead to the most memorable culinary discoveries.",
+  "ko": "해외여행을 할 때 현지 문화를 이해하는 가장 좋은 방법 중 하나는 바로 길거리 음식입니다. 대만의 활기찬 야시장은 단순히 간단히 요기하는 곳 그 이상의 의미를 지닙니다. 그곳은 해가 진 뒤 여러 세대가 함께 어울리는 야외 거실 같은 역할을 하죠. 현지인처럼 식사하고 싶다면 관광객만이 아니라 주민들이 길게 줄 서 있는 노점을 찾아보세요. 메뉴판을 읽을 수 없더라도 익숙한 영역에서 벗어나 낯선 음식에 도전하는 것을 두려워하지 마세요. 다정한 미소와 함께 다른 사람이 먹고 있는 음식을 가리키는 것만으로도 종종 가장 기억에 남는 미식의 발견으로 이어지곤 합니다.",
+  "subject": "travel",
+  "expressions": [
+    {
+      "en": "a quick bite",
+      "ko": "간단한 식사, 요기",
+      "example": "Let's grab a quick bite before our flight boards.",
+      "exampleKo": "비행기 탑승하기 전에 간단하게 요기하자."
+    },
+    {
+      "en": "eat like a local",
+      "ko": "현지인처럼 먹다",
+      "example": "If you want to eat like a local, skip the hotel restaurant and explore the side alleys.",
+      "exampleKo": "현지인처럼 식사하고 싶다면 호텔 레스토랑 대신 골목길을 둘러보세요."
+    },
+    {
+      "en": "step out of one's comfort zone",
+      "ko": "익숙하고 편안한 영역에서 벗어나다",
+      "example": "Traveling alone really pushed me to step out of my comfort zone.",
+      "exampleKo": "혼자 여행한 경험은 내가 익숙한 틀에서 벗어나도록 이끌어 주었다."
+    },
+    {
+      "en": "lead to",
+      "ko": "~로 이어지다",
+      "example": "Taking an accidental wrong turn often leads to the best hidden spots.",
+      "exampleKo": "길을 잘못 든 실수가 종종 최고의 숨은 명소로 이어지기도 한다."
+    }
+  ]
+}
