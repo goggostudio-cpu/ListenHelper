@@ -1,0 +1,31 @@
+{
+  "en": "Real growth rarely happens when everything goes as planned. It begins the moment you step outside your comfort zone and treat your mistakes as valuable lessons rather than personal failures.",
+  "ko": "진정한 성장은 모든 것이 계획대로 흘러갈 때 찾아오지 않습니다. 익숙하고 편안한 영역을 벗어나 실수를 개인적인 실패가 아닌 값진 배움으로 받아들이는 순간 시작됩니다.",
+  "subject": "quote",
+  "expressions": [
+    {
+      "en": "go as planned",
+      "ko": "계획대로 되다",
+      "example": "The presentation didn't go as planned, but the client was still impressed.",
+      "exampleKo": "발표가 계획대로 진행되지는 않았지만, 고객은 여전히 깊은 인상을 받았습니다."
+    },
+    {
+      "en": "step outside one's comfort zone",
+      "ko": "안주하던 편안한 영역을 벗어나다",
+      "example": "Traveling alone for the first time helped me step outside my comfort zone.",
+      "exampleKo": "처음으로 혼자 여행을 떠난 것은 익숙한 틀을 깨고 나오는 데 큰 도움이 되었습니다."
+    },
+    {
+      "en": "valuable lesson",
+      "ko": "값진 교훈, 소중한 배움",
+      "example": "Failing that job interview taught me a valuable lesson about preparation.",
+      "exampleKo": "그 면접에서 떨어진 경험은 나에게 준비 과정에 대한 값진 교훈을 주었습니다."
+    },
+    {
+      "en": "rather than",
+      "ko": "~하기보다는, ~대신에",
+      "example": "Try to focus on steady progress rather than quick results.",
+      "exampleKo": "빠른 결과에 집착하기보다는 꾸준한 발전에 집중해 보세요."
+    }
+  ]
+}
