@@ -1,0 +1,31 @@
+{
+  "en": "It was pouring on my way home from work, and my hands were full with heavy groceries. As I hurried toward the bus stop, the paper bag tore, spilling oranges and cans across the wet sidewalk. I just stood there, close to tears and exhausted from a long day. Before I could even react, an elderly man with a large black umbrella stopped. Without saying a word, he shielded me from the rain while a young woman rushed over to help collect my scattered things. She even handed me a spare tote bag she had in her backpack. That simple act of kindness completely turned my miserable evening around. It reminded me that even on the gloomiest days, a little warmth from strangers can make all the difference.",
+  "ko": "퇴근길에 비가 쏟아졌고, 양손에는 무거운 장바구니가 들려 있었다. 버스 정류장으로 서둘러 가던 중 종이 봉투가 찢어지면서 오렌지와 캔들이 젖은 보도블록 위로 쏟아져 버렸다. 고된 하루에 지칠 대로 지쳐 눈물이 핑 돌 지경으로 그저 멍하니 서 있었다. 미처 손쓸 틈도 없이, 커다란 검은 우산을 든 한 할아버지께서 발걸음을 멈추셨다. 할아버지는 아무 말 없이 내게 비를 가려 주셨고, 한 젊은 여성은 흩어진 물건들을 주워 담는 걸 도와주러 달려왔다. 그 여성은 심지어 배낭에 있던 여분의 에코백까지 건네주었다. 그 작은 친절 덕분에 엉망이었던 저녁이 완전히 달라졌다. 아무리 우울한 날이라도 낯선 이가 건네는 작은 온기가 모든 것을 바꿔 놓을 수 있다는 걸 깨달았다.",
+  "subject": "story",
+  "expressions": [
+    {
+      "en": "close to tears",
+      "ko": "울컥하는, 눈물이 날 것 같은",
+      "example": "She was completely exhausted and close to tears after the stressful presentation.",
+      "exampleKo": "그녀는 스트레스가 심했던 발표가 끝난 뒤 완전히 지쳐서 눈물이 날 것 같았다."
+    },
+    {
+      "en": "without saying a word",
+      "ko": "아무 말 없이, 한마디 말도 않고",
+      "example": "He listened to my entire story without saying a word.",
+      "exampleKo": "그는 한마디 말도 없이 내 이야기를 끝까지 들어주었다."
+    },
+    {
+      "en": "turn (something) around",
+      "ko": "(상황·기분 등을) 호전시키다, 완전히 바꾸다",
+      "example": "A hot cup of coffee and a short walk turned my mood around.",
+      "exampleKo": "따뜻한 커피 한 잔과 짧은 산책 덕분에 기분이 완전히 풀렸다."
+    },
+    {
+      "en": "make all the difference",
+      "ko": "큰 차이를 만들다, 결정적인 역할을 하다",
+      "example": "A sincere compliment can make all the difference to someone having a bad day.",
+      "exampleKo": "진심 어린 칭찬 한마디는 안 좋은 하루를 보내고 있는 사람에게 큰 힘이 될 수 있다."
+    }
+  ]
+}
