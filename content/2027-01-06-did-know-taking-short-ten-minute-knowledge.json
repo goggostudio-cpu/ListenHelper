@@ -1,0 +1,31 @@
+{
+  "en": "Did you know that taking a short ten-minute walk right after a meal can significantly lower your blood sugar levels? Many people believe that intense workouts are the only way to stay fit, but light movement makes a huge difference. When you walk after eating, your muscles use glucose for energy before it turns into stored fat. This simple habit also prevents that sluggish afternoon feeling and aids your digestion. You do not need expensive gym gear; just putting on your shoes and strolling around the block can boost your overall well-being.",
+  "ko": "식사 직후 10분 정도 가볍게 산책하는 것만으로도 혈당 수치를 크게 낮출 수 있다는 사실을 알고 계셨나요? 많은 사람들이 격렬한 운동만이 건강을 유지하는 유일한 방법이라고 생각하지만, 가벼운 움직임도 큰 차이를 만들어 냅니다. 식사 후 걸으면 근육이 포도당을 에너지로 먼저 소비하여 지방으로 축적되는 것을 막아 줍니다. 이 간단한 습관은 오후의 나른한 식곤증을 예방하고 소화를 돕기도 합니다. 값비싼 운동 장비는 필요 없습니다. 그저 신발을 신고 동네를 한 바퀴 걷는 것만으로도 전반적인 건강을 크게 끌어올릴 수 있습니다.",
+  "subject": "knowledge",
+  "expressions": [
+    {
+      "en": "make a huge difference",
+      "ko": "큰 차이를 만들다, 큰 영향을 미치다",
+      "example": "Getting an extra hour of sleep every night can make a huge difference in your mood.",
+      "exampleKo": "매일 밤 한 시간 더 자는 것은 기분에 큰 차이를 만들 수 있습니다."
+    },
+    {
+      "en": "turn into",
+      "ko": "~으로 변하다, 바뀌다",
+      "example": "Without consistent practice, your creative ideas might never turn into real projects.",
+      "exampleKo": "꾸준한 연습이 없다면 창의적인 아이디어가 실제 프로젝트로 발전하지 못할 수도 있습니다."
+    },
+    {
+      "en": "sluggish",
+      "ko": "나른한, 몸이 무거운",
+      "example": "I always feel sluggish on rainy afternoons, so I drink green tea to wake up.",
+      "exampleKo": "저는 비 오는 오후면 늘 몸이 나른해져서 잠을 깨려고 녹차를 마십니다."
+    },
+    {
+      "en": "around the block",
+      "ko": "동네 한 바퀴, 블록 주변",
+      "example": "She likes to listen to podcasts while walking around the block after dinner.",
+      "exampleKo": "그녀는 저녁 식사 후 동네를 한 바퀴 산책하며 팟캐스트 듣는 것을 좋아합니다."
+    }
+  ]
+}
