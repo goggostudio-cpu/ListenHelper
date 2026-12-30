@@ -1,0 +1,31 @@
+{
+  "en": "Hey Minho, do you have a quick minute? I wanted to touch base with you before our client presentation this afternoon. I went over the latest slide deck, and everything looks solid, but I think we should double-check the budget section just to be safe. Also, could you walk me through your part so we can make sure our timing is on track? Once we align on that, I'll send an update to the rest of the team. Let's touch on these points over coffee before the meeting starts.",
+  "ko": "민호 씨, 잠깐 시간 있으세요? 오늘 오후 고객사 발표 전에 간단히 이야기를 좀 나누고 싶어서요. 최신 슬라이드를 검토해 봤는데 전반적으로 아주 좋습니다. 다만 확실히 해두기 위해 예산 부분을 다시 한번 확인해 보는 게 좋을 것 같아요. 그리고 시간 배분이 계획대로 잘 맞는지 확인하게 민호 씨 발표 파트를 한번 차근차근 설명해 주실 수 있나요? 그 부분 조율이 끝나면 나머지 팀원들에게도 내용을 공유할게요. 회의 시작 전에 커피 한잔하면서 이야기 나눠요.",
+  "subject": "business",
+  "expressions": [
+    {
+      "en": "touch base with",
+      "ko": "~와 간단히 이야기하다, 상황을 확인하다",
+      "example": "Let's touch base next Monday to discuss the quarterly goals.",
+      "exampleKo": "다음 주 월요일에 간단히 이야기 나눠서 분기 목표를 논의합시다."
+    },
+    {
+      "en": "walk someone through",
+      "ko": "~에게 차근차근 설명해주다",
+      "example": "Can you walk me through the new software setup process?",
+      "exampleKo": "새 소프트웨어 설정 과정을 차근차근 설명해 주실 수 있나요?"
+    },
+    {
+      "en": "on track",
+      "ko": "계획대로 진행 중인, 순조로운",
+      "example": "Despite a few minor delays, the product launch is still on track.",
+      "exampleKo": "약간의 지연이 있었지만, 제품 출시는 여전히 계획대로 순조롭게 진행 중입니다."
+    },
+    {
+      "en": "align on",
+      "ko": "~에 대해 의견을 조율하다, 합의하다",
+      "example": "We need to align on the project timeline before the kickoff meeting.",
+      "exampleKo": "킥오프 미팅 전에 프로젝트 일정에 대해 의견을 조율해야 합니다."
+    }
+  ]
+}
