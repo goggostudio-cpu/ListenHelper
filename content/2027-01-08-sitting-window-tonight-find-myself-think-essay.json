@@ -1,0 +1,31 @@
+{
+  "en": "Sitting by my window tonight, I find myself thinking about a quiet afternoon in a foreign city last autumn. I had lost my way looking for a famous museum, but instead, I stumbled upon a tiny bakery tucked into a narrow alley. The aroma of freshly baked cinnamon bread pulled me inside. With no shared language, the elderly baker and I exchanged warm smiles and simple hand gestures. In that brief moment, my anxiety about being lost melted away. We often travel to see world-famous sights, but what truly stays with us are these unexpected detours. Stepping outside our comfort zone doesn't require grand adventures; sometimes, it just means being open to the surprises hidden around the next corner.",
+  "ko": "오늘 밤 창가에 앉아 있으니 지난가을 낯선 도시에서 보낸 어느 한적한 오후가 떠오릅니다. 유명한 박물관을 찾다가 길을 잃었지만, 우연히 좁은 골목길에 숨어 있던 작은 빵집을 발견했죠. 갓 구운 시나몬 빵 냄새에 이끌려 안으로 들어갔습니다. 말은 통하지 않았지만, 어르신 제빵사와 저는 따뜻한 미소와 손짓을 주고받았습니다. 그 짧은 순간, 길을 잃었다는 불안감은 눈 녹듯 사라졌습니다. 우리는 흔히 유명한 명소를 보러 여행을 떠나지만, 마음에 진정 오래 남는 것은 이런 뜻밖의 우회로인 것 같습니다. 익숙한 안락함을 벗어나는 데 대단한 모험이 필요한 것은 아닙니다. 그저 다음 모퉁이에 숨겨진 뜻밖의 선물에 마음을 열어두는 것만으로도 충분하니까요.",
+  "subject": "essay",
+  "expressions": [
+    {
+      "en": "stumble upon",
+      "ko": "우연히 발견하다",
+      "example": "While browsing through the old bookstore, I stumbled upon a rare edition of my favorite novel.",
+      "exampleKo": "오래된 서점을 둘러보다가 내가 가장 좋아하는 소설의 희귀본을 우연히 발견했다."
+    },
+    {
+      "en": "melt away",
+      "ko": "눈 녹듯 사라지다",
+      "example": "All the stress from work seemed to melt away the moment I arrived at the quiet beach.",
+      "exampleKo": "한적한 해변에 도착하는 순간 일에서 오는 모든 스트레스가 눈 녹듯 사라지는 것 같았다."
+    },
+    {
+      "en": "stay with",
+      "ko": "~의 기억 속에 남다",
+      "example": "The warm kindness of the locals will stay with me for the rest of my life.",
+      "exampleKo": "현지인들의 따뜻한 친절은 평생 내 기억에 오래 남아 있을 것이다."
+    },
+    {
+      "en": "step outside one's comfort zone",
+      "ko": "익숙하고 편안한 틀에서 벗어나다",
+      "example": "Traveling alone for the first time helped me step outside my comfort zone and grow more confident.",
+      "exampleKo": "처음으로 혼자 여행을 떠나 본 일은 익숙한 틀을 깨고 자신감을 키우는 데 큰 도움이 되었다."
+    }
+  ]
+}
