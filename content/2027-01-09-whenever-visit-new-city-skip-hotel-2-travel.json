@@ -1,0 +1,31 @@
+{
+  "en": "Whenever I visit a new city, I skip the hotel breakfast and head straight to a local morning market. In places like Taipei or Bangkok, these markets are the beating heart of neighborhood life. You will see vendors grilling savory pancakes, brewing strong spiced tea, and chatting with regulars. Food is not just something you eat; it reflects how people connect and start their day. Pointing at a steaming pot and trying a dish you cannot name might feel intimidating at first, but it is often the most rewarding way to experience the local culture firsthand.",
+  "ko": "새로운 도시를 방문할 때마다 저는 호텔 조식을 거르고 곧장 현지 아침 시장으로 향합니다. 타이베이나 방콕 같은 곳에서 이런 시장은 동네 사람들의 삶을 엿볼 수 있는 심장부와 같습니다. 짭조름한 전을 부치고, 진한 향신료 차를 끓이며, 단골손님들과 정답게 대화를 나누는 상인들을 볼 수 있죠. 음식은 단순히 먹는 것에 그치지 않고, 사람들이 어떻게 교류하고 하루를 시작하는지를 보여줍니다. 김이 모락모락 나는 냄비를 가리키며 이름도 모르는 요리에 도전하는 일이 처음에는 다소 부담스러울 수 있지만, 현지 문화를 직접 경험하는 가장 보람찬 방법이 되곤 합니다.",
+  "subject": "travel",
+  "expressions": [
+    {
+      "en": "head straight to",
+      "ko": "~로 곧장 향하다",
+      "example": "After a long flight, we decided to head straight to the beach.",
+      "exampleKo": "긴 비행 끝에 우리는 해변으로 곧장 향하기로 했다."
+    },
+    {
+      "en": "the beating heart of",
+      "ko": "~의 심장부, 중심",
+      "example": "The central plaza has always been the beating heart of the old town.",
+      "exampleKo": "중앙 광장은 언제나 구시가지의 중심 역할을 해왔다."
+    },
+    {
+      "en": "intimidating at first",
+      "ko": "처음에는 낯설고 부담스러운",
+      "example": "Ordering food in a foreign language can be intimidating at first.",
+      "exampleKo": "외국어로 음식을 주문하는 것은 처음에는 다소 부담스러울 수 있다."
+    },
+    {
+      "en": "experience ... firsthand",
+      "ko": "~을 직접 경험하다",
+      "example": "Traveling alone allowed me to experience the country firsthand.",
+      "exampleKo": "혼자 여행한 덕분에 그 나라를 직접 경험해 볼 수 있었다."
+    }
+  ]
+}
